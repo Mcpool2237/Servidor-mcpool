@@ -1,0 +1,2 @@
+# Servidor-mcpool
+Normal
